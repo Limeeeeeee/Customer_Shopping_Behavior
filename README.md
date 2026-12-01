@@ -67,7 +67,7 @@ Created an interactive dashboard featuring:
 
 ## Dashboard Preview
 
-https://github.com/Limeeeeeee/Customer_Shopping_Behavior/blob/main/Screenshot/Dashboard%20overview.png
+![Power BI Dashboard](Screenshots/Dashboard overview.png)
 
 ## Project Structure
 
