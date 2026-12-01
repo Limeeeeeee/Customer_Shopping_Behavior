@@ -67,7 +67,7 @@ Created an interactive dashboard featuring:
 
 ## Dashboard Preview
 
-![Power BI Dashboard](Screenshots/Dashboard overview.png)
+![Power BI Dashboard](Screenshot/Dashboard-overview.png)
 
 ## Project Structure
 
