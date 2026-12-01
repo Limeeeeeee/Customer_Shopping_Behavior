@@ -74,16 +74,20 @@ Created an interactive dashboard featuring:
 ```text
 Customer-Shopping-Behavior-Analysis/
 │
+├── Dashboard/
+│   └── Power BI file (.pbix)
+│
 ├── Dataset/
+│   ├── Excel file
+│   ├── SQL file
+│   └── Python file
 │
-├── SQL/
+├── Documentation/
+│   ├── Business requirement
+│   └── Customer shopping behavior analysis
 │
-├── Python/
-│
-├── PowerBI/
-│   └── Dashboard.pbix
-│
-├── Screenshots/
+├── Screenshot/
+│   └── Dashboard-overview
 │
 └── README.md
 ```
